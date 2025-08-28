@@ -1,0 +1,35 @@
+[
+  {
+    "listing_id": 1,
+    "url": "https://www.etsy.com/listing/1/blue-white-large-acrylic-painting",
+    "MainImage": {
+      "url_570xN": "https://example.com/image1.jpg"
+    },
+    "title": "Blue White Large Acrylic Painting in Gerhard Richta...",
+    "currency_code": "USD",
+    "price": "259.00",
+    "quantity": 5
+  },
+  {
+    "listing_id": 2,
+    "url": "https://www.etsy.com/listing/2/multi-colour-birds-scarf",
+    "MainImage": {
+      "url_570xN": "https://example.com/image2.jpg"
+    },
+    "title": "Multi Colour Birds Teal Green Summer Scarf / Spring Accessory",
+    "currency_code": "GBP",
+    "price": "8.00",
+    "quantity": 15
+  },
+  {
+    "listing_id": 3,
+    "url": "https://www.etsy.com/listing/3/dickasaurus-magnet",
+    "MainImage": {
+      "url_570xN": "https://example.com/image3.jpg"
+    },
+    "title": "Dorce A DICASARINS Dickasaurus magnet 2pk",
+    "currency_code": "USD",
+    "price": "3.50",
+    "quantity": 25
+  }
+]
